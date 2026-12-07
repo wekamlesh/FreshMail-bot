@@ -1,1 +1,1 @@
-/remove_suppressed_eu freshservice emailwhichneedstoremoved@gmail.com
+/remove_suppressed_eu freshservice test@test.com
